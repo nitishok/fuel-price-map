@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T20:47:41+00:00",
+  "lastUpdated": "2026-12-16T12:51:46+00:00",
   "source": "bankbazaar.com, petroldieselprice.com, goodreturns.in",
   "cities": [
     {
@@ -493,7 +493,7 @@
       "petrol": 112.99,
       "diesel": 104.15,
       "cng": null,
-      "priceUpdated": "2026-12-14"
+      "priceUpdated": "2026-12-16"
     },
     {
       "name": "Kozhikode",
@@ -593,7 +593,7 @@
       "petrol": 115.34,
       "diesel": 104.15,
       "cng": null,
-      "priceUpdated": "2026-12-14"
+      "priceUpdated": "2026-12-16"
     },
     {
       "name": "Hyderabad",
@@ -630,8 +630,8 @@
       "state": "Telangana",
       "lat": 18.4386,
       "lng": 79.1288,
-      "petrol": 115.73,
-      "diesel": 103.82,
+      "petrol": 116.5,
+      "diesel": 36.0,
       "cng": null,
       "priceUpdated": "2026-12-16"
     },
@@ -1185,8 +1185,8 @@
       "state": "Uttar Pradesh",
       "lat": 28.6692,
       "lng": 77.4538,
-      "petrol": 101.88,
-      "diesel": 95.36,
+      "petrol": 101.8,
+      "diesel": 95.29,
       "cng": 97.59,
       "priceUpdated": "2026-12-16"
     },
@@ -1255,8 +1255,8 @@
       "state": "Uttar Pradesh",
       "lat": 26.7606,
       "lng": 83.3732,
-      "petrol": 102.17,
-      "diesel": 95.65,
+      "petrol": 102.13,
+      "diesel": 95.62,
       "cng": null,
       "priceUpdated": "2026-12-16"
     },
@@ -1284,7 +1284,7 @@
       "state": "Uttar Pradesh",
       "lat": 26.7922,
       "lng": 82.1998,
-      "petrol": 101.89,
+      "petrol": 110.0,
       "diesel": 95.36,
       "cng": null,
       "priceUpdated": "2026-12-16"
@@ -1542,8 +1542,8 @@
       "state": "Punjab",
       "lat": 30.211,
       "lng": 74.9455,
-      "petrol": 104.63,
-      "diesel": 94.57,
+      "petrol": 104.81,
+      "diesel": 94.75,
       "cng": null,
       "priceUpdated": "2026-12-16"
     },
@@ -1573,7 +1573,7 @@
       "lat": 28.4595,
       "lng": 77.0266,
       "petrol": 102.97,
-      "diesel": 95.2,
+      "diesel": 102.12,
       "cng": 94.01,
       "priceUpdated": "2026-12-16"
     },
@@ -1685,7 +1685,7 @@
       "petrol": 109.33,
       "diesel": 101.02,
       "cng": null,
-      "priceUpdated": "2026-12-14"
+      "priceUpdated": "2026-12-16"
     },
     {
       "name": "Puri",
@@ -1724,7 +1724,7 @@
       "petrol": 109.33,
       "diesel": 101.02,
       "cng": null,
-      "priceUpdated": "2026-12-14"
+      "priceUpdated": "2026-12-16"
     },
     {
       "name": "Guwahati",
